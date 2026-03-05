@@ -65,7 +65,7 @@ This project leverages the **Gemini Robotics ER** model and Google ADK to build 
 
 Start the FastAPI server using `uv`:
 ```bash
-uv run python app/main.py
+uv run python -m app.main
 ```
 The API will be available at `http://localhost:8000`. You can visit this URL in your browser to use the built-in test form.
 
@@ -74,7 +74,7 @@ The API will be available at `http://localhost:8000`. You can visit this URL in 
 #### Local Logic Test
 To test the core `robot_helper` logic and see the HTML output in your default browser:
 ```bash
-uv run python test/agent_test.py
+uv run python -m test.agent_test
 ```
 
 #### API Integration Test
