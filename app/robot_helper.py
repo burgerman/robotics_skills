@@ -2,7 +2,7 @@ from agents.robot_agent.google_robot import call_gemini_robotics_er
 from skills.image_resize_skill import get_image_resized
 from skills.visualize_helper_skill import generate_point_html
 
-def robot_helper(img_file_path, prompt) -> str:
+async def robot_helper(img_file_path, prompt) -> str:
     """
     Main service entry point for identifying objects in an image.
 
