@@ -33,7 +33,7 @@ async def api_robot_helper(
             temp_image.close()
             
             # Call the robot_helper with the tmp path
-            html_content = robot_helper(temp_path, prompt)
+            html_content = await robot_helper(temp_path, prompt)
             
             return HTMLResponse(content=html_content)
             
